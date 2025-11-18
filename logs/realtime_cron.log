@@ -1,0 +1,564 @@
+[2025-11-13T10:32:29+01:00] running realtime poll (limit=5, push=1)
+prepared 918 realtime docs
+wrote data/navitia_live_simple.jsonl
+indexed 918 docs into rse_live
+[2025-11-13T10:33:25+01:00] done
+[2025-11-13T10:41:21+01:00] running realtime poll (limit=5, push=1)
+prepared 918 realtime docs
+wrote data/navitia_live_simple.jsonl
+indexed 918 docs into rse_live
+[2025-11-13T10:42:22+01:00] done
+[2025-11-13T10:57:57+01:00] running realtime poll (limit=5, push=1)
+prepared 918 realtime docs
+wrote data/navitia_live_simple.jsonl
+indexed 918 docs into rse_live
+[2025-11-13T10:59:06+01:00] done
+[2025-11-13T11:10:17+01:00] running realtime poll (limit=5, push=1)
+prepared 918 realtime docs
+wrote data/navitia_live_simple.jsonl
+indexed 918 docs into rse_live; bulk_status=200
+[2025-11-13T11:11:33+01:00] done
+[2025-11-13T11:16:07+01:00] running realtime poll (limit=50, push=1)
+prepared 4451 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=3524, updated=927, failed=0
+indexed 4451 docs into rse_live; bulk_status=201
+[2025-11-13T11:17:17+01:00] done
+[2025-11-13T11:18:56+01:00] running realtime poll (limit=50, push=1)
+prepared 4452 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=4399, updated=53, failed=0
+indexed 4452 docs into rse_live; bulk_status=201
+[2025-11-13T11:20:16+01:00] done
+[2025-11-13T11:23:57+01:00] running realtime poll (limit=50, push=1)
+prepared 4451 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=37, updated=4414, failed=0
+indexed 4451 docs into rse_live; bulk_status=200
+[2025-11-13T11:25:22+01:00] done
+[2025-11-13T11:32:13+01:00] running realtime poll (limit=500, push=1)
+prepared 8515 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=3626, updated=4889, failed=0
+indexed 8515 docs into rse_live; bulk_status=200
+[2025-11-13T11:33:22+01:00] done
+[2025-11-13T11:37:58+01:00] running realtime poll (limit=500, push=1)
+prepared 8514 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=42, updated=8472, failed=0
+indexed 8514 docs into rse_live; bulk_status=200
+[2025-11-13T11:39:13+01:00] done
+[2025-11-13T11:45:01+01:00] running realtime poll (limit=10, push=1)
+prepared 1681 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=3, updated=1678, failed=0
+indexed 1681 docs into rse_live; bulk_status=200
+[2025-11-13T11:46:06+01:00] done
+[2025-11-13T11:50:02+01:00] running realtime poll (limit=10, push=1)
+prepared 1681 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=0, updated=1681, failed=0
+indexed 1681 docs into rse_live; bulk_status=200
+[2025-11-13T11:51:02+01:00] done
+[2025-11-13T11:55:01+01:00] running realtime poll (limit=10, push=1)
+prepared 1681 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=4, updated=1677, failed=0
+indexed 1681 docs into rse_live; bulk_status=200
+[2025-11-13T11:55:58+01:00] done
+[2025-11-13T12:00:01+01:00] running realtime poll (limit=10, push=1)
+prepared 1681 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=2, updated=1679, failed=0
+indexed 1681 docs into rse_live; bulk_status=200
+[2025-11-13T12:01:00+01:00] done
+[2025-11-13T12:05:01+01:00] running realtime poll (limit=10, push=1)
+prepared 1681 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=2, updated=1679, failed=0
+indexed 1681 docs into rse_live; bulk_status=200
+[2025-11-13T12:06:06+01:00] done
+[2025-11-13T12:10:01+01:00] running realtime poll (limit=10, push=1)
+prepared 1681 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=6, updated=1675, failed=0
+indexed 1681 docs into rse_live; bulk_status=200
+[2025-11-13T12:11:05+01:00] done
+[2025-11-13T12:15:01+01:00] running realtime poll (limit=10, push=1)
+prepared 1680 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=7, updated=1673, failed=0
+indexed 1680 docs into rse_live; bulk_status=200
+[2025-11-13T12:16:05+01:00] done
+[2025-11-13T12:20:01+01:00] running realtime poll (limit=10, push=1)
+prepared 1680 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=4, updated=1676, failed=0
+indexed 1680 docs into rse_live; bulk_status=200
+[2025-11-13T12:21:06+01:00] done
+[2025-11-13T12:24:32+01:00] running realtime poll (limit=10, push=1)
+[2025-11-13T12:25:01+01:00] running realtime poll (limit=10, push=1)
+prepared 1680 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=1680, updated=0, failed=0
+indexed 1680 docs into rse_live; bulk_status=201
+[2025-11-13T12:25:25+01:00] done
+prepared 1680 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=1680, updated=0, failed=0
+indexed 1680 docs into rse_live; bulk_status=201
+[2025-11-13T12:25:57+01:00] done
+[2025-11-13T12:30:01+01:00] running realtime poll (limit=10, push=1)
+prepared 1679 realtime docs
+wrote data/navitia_live_simple.jsonl
+bulk summary: created=1679, updated=0, failed=0
+indexed 1679 docs into rse_live; bulk_status=201
+[2025-11-13T12:31:22+01:00] done
+[2025-11-13T12:35:01+01:00] running realtime poll (limit=10, push=1)
+error fetching stop_area:SNCF:87745497: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87745497/departures?count=10
+error fetching stop_area:SNCF:87365155: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87365155/departures?count=10
+error fetching stop_area:SNCF:87761270: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87761270/departures?count=10
+error fetching stop_area:SNCF:87295055: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87295055/departures?count=10
+error fetching stop_area:SNCF:87721324: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87721324/departures?count=10
+error fetching stop_area:SNCF:87697011: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87697011/departures?count=10
+error fetching stop_area:SNCF:87287219: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87287219/departures?count=10
+error fetching stop_area:SNCF:87757567: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87757567/departures?count=10
+error fetching stop_area:SNCF:87757674: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87757674/departures?count=10
+error fetching stop_area:SNCF:87611715: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87611715/departures?count=10
+error fetching stop_area:SNCF:87758755: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87758755/departures?count=10
+error fetching stop_area:SNCF:88210060: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:88210060/departures?count=10
+error fetching stop_area:SNCF:87317255: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87317255/departures?count=10
+error fetching stop_area:SNCF:87191387: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87191387/departures?count=10
+error fetching stop_area:SNCF:87405571: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87405571/departures?count=10
+error fetching stop_area:SNCF:87761791: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87761791/departures?count=10
+error fetching stop_area:SNCF:87191643: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87191643/departures?count=10
+error fetching stop_area:SNCF:87635854: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87635854/departures?count=10
+error fetching stop_area:SNCF:80142893: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:80142893/departures?count=10
+error fetching stop_area:SNCF:87296459: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87296459/departures?count=10
+error fetching stop_area:SNCF:87582726: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87582726/departures?count=10
+error fetching stop_area:SNCF:87718155: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87718155/departures?count=10
+error fetching stop_area:SNCF:87718841: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87718841/departures?count=10
+error fetching stop_area:SNCF:87582668: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87582668/departures?count=10
+error fetching stop_area:SNCF:87144410: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87144410/departures?count=10
+error fetching stop_area:SNCF:87747196: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87747196/departures?count=10
+error fetching stop_area:SNCF:87758672: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87758672/departures?count=10
+error fetching stop_area:SNCF:87683680: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87683680/departures?count=10
+error fetching stop_area:SNCF:87580340: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87580340/departures?count=10
+error fetching stop_area:SNCF:87671479: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87671479/departures?count=10
+error fetching stop_area:SNCF:87784231: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87784231/departures?count=10
+error fetching stop_area:SNCF:87314526: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87314526/departures?count=10
+error fetching stop_area:SNCF:87444539: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87444539/departures?count=10
+error fetching stop_area:SNCF:87381848: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87381848/departures?count=10
+error fetching stop_area:SNCF:87746859: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87746859/departures?count=10
+error fetching stop_area:SNCF:87741272: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87741272/departures?count=10
+error fetching stop_area:SNCF:87697151: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87697151/departures?count=10
+error fetching stop_area:SNCF:87697144: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87697144/departures?count=10
+error fetching stop_area:SNCF:87597120: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87597120/departures?count=10
+error fetching stop_area:SNCF:87753657: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87753657/departures?count=10
+error fetching stop_area:SNCF:87345421: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87345421/departures?count=10
+error fetching stop_area:SNCF:87286146: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87286146/departures?count=10
+error fetching stop_area:SNCF:87396549: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87396549/departures?count=10
+error fetching stop_area:SNCF:87360339: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87360339/departures?count=10
+error fetching stop_area:SNCF:87737759: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87737759/departures?count=10
+error fetching stop_area:SNCF:87281121: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87281121/departures?count=10
+error fetching stop_area:SNCF:87545467: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87545467/departures?count=10
+error fetching stop_area:SNCF:87192153: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87192153/departures?count=10
+error fetching stop_area:SNCF:87342014: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87342014/departures?count=10
+error fetching stop_area:SNCF:87407502: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87407502/departures?count=10
+error fetching stop_area:SNCF:87394486: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87394486/departures?count=10
+error fetching stop_area:SNCF:87643957: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87643957/departures?count=10
+error fetching stop_area:SNCF:87192401: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87192401/departures?count=10
+error fetching stop_area:SNCF:87714378: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87714378/departures?count=10
+error fetching stop_area:SNCF:87215707: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87215707/departures?count=10
+error fetching stop_area:SNCF:87543058: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87543058/departures?count=10
+error fetching stop_area:SNCF:87672212: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87672212/departures?count=10
+error fetching stop_area:SNCF:87734251: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87734251/departures?count=10
+error fetching stop_area:SNCF:87286864: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87286864/departures?count=10
+error fetching stop_area:SNCF:87381137: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87381137/departures?count=10
+error fetching stop_area:SNCF:87763250: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87763250/departures?count=10
+error fetching stop_area:SNCF:87672162: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87672162/departures?count=10
+error fetching stop_area:SNCF:87613075: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87613075/departures?count=10
+error fetching stop_area:SNCF:87586321: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87586321/departures?count=10
+error fetching stop_area:SNCF:87545251: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87545251/departures?count=10
+error fetching stop_area:SNCF:87751750: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87751750/departures?count=10
+error fetching stop_area:SNCF:87594465: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87594465/departures?count=10
+error fetching stop_area:SNCF:87192104: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87192104/departures?count=10
+error fetching stop_area:SNCF:87535096: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87535096/departures?count=10
+error fetching stop_area:SNCF:87337089: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87337089/departures?count=10
+error fetching stop_area:SNCF:87758599: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87758599/departures?count=10
+error fetching stop_area:SNCF:87386730: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87386730/departures?count=10
+error fetching stop_area:SNCF:87734111: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87734111/departures?count=10
+error fetching stop_area:SNCF:87491233: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87491233/departures?count=10
+error fetching stop_area:SNCF:87611764: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87611764/departures?count=10
+error fetching stop_area:SNCF:87240234: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87240234/departures?count=10
+error fetching stop_area:SNCF:87396572: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87396572/departures?count=10
+error fetching stop_area:SNCF:87345447: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87345447/departures?count=10
+error fetching stop_area:SNCF:87342246: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87342246/departures?count=10
+error fetching stop_area:SNCF:87314518: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87314518/departures?count=10
+error fetching stop_area:SNCF:87613224: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87613224/departures?count=10
+error fetching stop_area:SNCF:87316604: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87316604/departures?count=10
+error fetching stop_area:SNCF:87191684: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87191684/departures?count=10
+error fetching stop_area:SNCF:87172122: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87172122/departures?count=10
+error fetching stop_area:SNCF:87611749: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87611749/departures?count=10
+error fetching stop_area:SNCF:87134387: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87134387/departures?count=10
+error fetching stop_area:SNCF:87668459: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87668459/departures?count=10
+error fetching stop_area:SNCF:87317230: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87317230/departures?count=10
+error fetching stop_area:SNCF:87444059: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87444059/departures?count=10
+error fetching stop_area:SNCF:87281428: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87281428/departures?count=10
+error fetching stop_area:SNCF:87194357: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87194357/departures?count=10
+error fetching stop_area:SNCF:87415158: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87415158/departures?count=10
+error fetching stop_area:SNCF:80021402: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:80021402/departures?count=10
+error fetching stop_area:SNCF:87562421: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87562421/departures?count=10
+error fetching stop_area:SNCF:87271411: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87271411/departures?count=10
+error fetching stop_area:SNCF:87295600: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87295600/departures?count=10
+error fetching stop_area:SNCF:87313767: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87313767/departures?count=10
+error fetching stop_area:SNCF:87783266: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87783266/departures?count=10
+error fetching stop_area:SNCF:87545657: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87545657/departures?count=10
+error fetching stop_area:SNCF:87476200: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87476200/departures?count=10
+error fetching stop_area:SNCF:87726760: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87726760/departures?count=10
+error fetching stop_area:SNCF:87645002: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87645002/departures?count=10
+error fetching stop_area:SNCF:87611384: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87611384/departures?count=10
+error fetching stop_area:SNCF:87117457: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87117457/departures?count=10
+error fetching stop_area:SNCF:87694570: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87694570/departures?count=10
+error fetching stop_area:SNCF:87276543: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87276543/departures?count=10
+error fetching stop_area:SNCF:87683573: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87683573/departures?count=10
+error fetching stop_area:SNCF:87117119: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87117119/departures?count=10
+error fetching stop_area:SNCF:87429761: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87429761/departures?count=10
+error fetching stop_area:SNCF:87713347: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87713347/departures?count=10
+error fetching stop_area:SNCF:87304691: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87304691/departures?count=10
+error fetching stop_area:SNCF:87683789: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87683789/departures?count=10
+error fetching stop_area:SNCF:87171579: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87171579/departures?count=10
+error fetching stop_area:SNCF:87543207: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87543207/departures?count=10
+error fetching stop_area:SNCF:87381038: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87381038/departures?count=10
+error fetching stop_area:SNCF:87381046: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87381046/departures?count=10
+error fetching stop_area:SNCF:87295725: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87295725/departures?count=10
+error fetching stop_area:SNCF:87295733: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87295733/departures?count=10
+error fetching stop_area:SNCF:87765008: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87765008/departures?count=10
+error fetching stop_area:SNCF:87318964: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87318964/departures?count=10
+error fetching stop_area:SNCF:87616011: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87616011/departures?count=10
+error fetching stop_area:SNCF:87342584: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87342584/departures?count=10
+error fetching stop_area:SNCF:87576439: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87576439/departures?count=10
+error fetching stop_area:SNCF:87718551: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87718551/departures?count=10
+error fetching stop_area:SNCF:87448514: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87448514/departures?count=10
+error fetching stop_area:SNCF:87313296: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87313296/departures?count=10
+error fetching stop_area:SNCF:87691725: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87691725/departures?count=10
+error fetching stop_area:SNCF:87215111: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87215111/departures?count=10
+error fetching stop_area:SNCF:87407056: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87407056/departures?count=10
+error fetching stop_area:SNCF:87407049: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87407049/departures?count=10
+error fetching stop_area:SNCF:87611533: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87611533/departures?count=10
+error fetching stop_area:SNCF:87171561: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87171561/departures?count=10
+error fetching stop_area:SNCF:87437806: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87437806/departures?count=10
+error fetching stop_area:SNCF:87571638: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87571638/departures?count=10
+error fetching stop_area:SNCF:87110296: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87110296/departures?count=10
+error fetching stop_area:SNCF:87574442: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87574442/departures?count=10
+error fetching stop_area:SNCF:87115337: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87115337/departures?count=10
+error fetching stop_area:SNCF:87644039: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87644039/departures?count=10
+error fetching stop_area:SNCF:87141408: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87141408/departures?count=10
+error fetching stop_area:SNCF:87590349: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87590349/departures?count=10
+error fetching stop_area:SNCF:87141416: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87141416/departures?count=10
+error fetching stop_area:SNCF:87170068: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87170068/departures?count=10
+error fetching stop_area:SNCF:80142778: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:80142778/departures?count=10
+error fetching stop_area:SNCF:87170357: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87170357/departures?count=10
+error fetching stop_area:SNCF:87618702: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87618702/departures?count=10
+error fetching stop_area:SNCF:87613604: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87613604/departures?count=10
+error fetching stop_area:SNCF:87684191: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87684191/departures?count=10
+error fetching stop_area:SNCF:87695015: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87695015/departures?count=10
+error fetching stop_area:SNCF:87758680: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87758680/departures?count=10
+error fetching stop_area:SNCF:87783647: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87783647/departures?count=10
+error fetching stop_area:SNCF:87764571: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87764571/departures?count=10
+error fetching stop_area:SNCF:87773457: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87773457/departures?count=10
+error fetching stop_area:SNCF:87394411: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87394411/departures?count=10
+error fetching stop_area:SNCF:87286179: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87286179/departures?count=10
+error fetching stop_area:SNCF:87342592: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87342592/departures?count=10
+error fetching stop_area:SNCF:87710780: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87710780/departures?count=10
+error fetching stop_area:SNCF:87144147: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87144147/departures?count=10
+error fetching stop_area:SNCF:87286872: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87286872/departures?count=10
+error fetching stop_area:SNCF:87313569: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87313569/departures?count=10
+error fetching stop_area:SNCF:87420828: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87420828/departures?count=10
+error fetching stop_area:SNCF:87726869: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87726869/departures?count=10
+error fetching stop_area:SNCF:87571604: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87571604/departures?count=10
+error fetching stop_area:SNCF:87681437: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87681437/departures?count=10
+error fetching stop_area:SNCF:87111864: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87111864/departures?count=10
+error fetching stop_area:SNCF:87640656: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87640656/departures?count=10
+error fetching stop_area:SNCF:87783324: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87783324/departures?count=10
+error fetching stop_area:SNCF:87755223: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87755223/departures?count=10
+error fetching stop_area:SNCF:87474189: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87474189/departures?count=10
+error fetching stop_area:SNCF:87314906: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87314906/departures?count=10
+error fetching stop_area:SNCF:87643890: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87643890/departures?count=10
+error fetching stop_area:SNCF:87213298: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87213298/departures?count=10
+error fetching stop_area:SNCF:87182840: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87182840/departures?count=10
+error fetching stop_area:SNCF:87784298: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87784298/departures?count=10
+error fetching stop_area:SNCF:87175042: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87175042/departures?count=10
+error fetching stop_area:SNCF:87118299: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87118299/departures?count=10
+error fetching stop_area:SNCF:87727909: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87727909/departures?count=10
+error fetching stop_area:SNCF:87215608: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87215608/departures?count=10
+error fetching stop_area:SNCF:87398735: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87398735/departures?count=10
+error fetching stop_area:SNCF:87732222: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87732222/departures?count=10
+error fetching stop_area:SNCF:87215616: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87215616/departures?count=10
+error fetching stop_area:SNCF:87615757: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87615757/departures?count=10
+error fetching stop_area:SNCF:87462911: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87462911/departures?count=10
+error fetching stop_area:SNCF:87139527: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87139527/departures?count=10
+error fetching stop_area:SNCF:87139535: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87139535/departures?count=10
+error fetching stop_area:SNCF:71718010: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:71718010/departures?count=10
+error fetching stop_area:SNCF:87411264: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87411264/departures?count=10
+error fetching stop_area:SNCF:87297291: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87297291/departures?count=10
+error fetching stop_area:SNCF:87141754: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87141754/departures?count=10
+error fetching stop_area:SNCF:87405712: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87405712/departures?count=10
+error fetching stop_area:SNCF:87783563: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87783563/departures?count=10
+error fetching stop_area:SNCF:87192658: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87192658/departures?count=10
+error fetching stop_area:SNCF:87193110: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87193110/departures?count=10
+error fetching stop_area:SNCF:87214247: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87214247/departures?count=10
+error fetching stop_area:SNCF:87582759: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87582759/departures?count=10
+error fetching stop_area:SNCF:87182113: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87182113/departures?count=10
+error fetching stop_area:SNCF:87659870: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87659870/departures?count=10
+error fetching stop_area:SNCF:87726778: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87726778/departures?count=10
+error fetching stop_area:SNCF:87184200: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87184200/departures?count=10
+error fetching stop_area:SNCF:82007187: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:82007187/departures?count=10
+error fetching stop_area:SNCF:87699223: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87699223/departures?count=10
+prepared 0 realtime docs
+no docs to push
+[2025-11-13T12:36:08+01:00] done
+[2025-11-13T12:40:01+01:00] running realtime poll (limit=10, push=1)
+error fetching stop_area:SNCF:87745497: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87745497/departures?count=10
+error fetching stop_area:SNCF:87365155: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87365155/departures?count=10
+error fetching stop_area:SNCF:87761270: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87761270/departures?count=10
+error fetching stop_area:SNCF:87295055: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87295055/departures?count=10
+error fetching stop_area:SNCF:87721324: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87721324/departures?count=10
+error fetching stop_area:SNCF:87697011: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87697011/departures?count=10
+error fetching stop_area:SNCF:87287219: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87287219/departures?count=10
+error fetching stop_area:SNCF:87757567: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87757567/departures?count=10
+error fetching stop_area:SNCF:87757674: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87757674/departures?count=10
+error fetching stop_area:SNCF:87611715: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87611715/departures?count=10
+error fetching stop_area:SNCF:87758755: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87758755/departures?count=10
+error fetching stop_area:SNCF:88210060: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:88210060/departures?count=10
+error fetching stop_area:SNCF:87317255: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87317255/departures?count=10
+error fetching stop_area:SNCF:87191387: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87191387/departures?count=10
+error fetching stop_area:SNCF:87405571: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87405571/departures?count=10
+error fetching stop_area:SNCF:87761791: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87761791/departures?count=10
+error fetching stop_area:SNCF:87191643: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87191643/departures?count=10
+error fetching stop_area:SNCF:87635854: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87635854/departures?count=10
+error fetching stop_area:SNCF:80142893: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:80142893/departures?count=10
+error fetching stop_area:SNCF:87296459: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87296459/departures?count=10
+error fetching stop_area:SNCF:87582726: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87582726/departures?count=10
+error fetching stop_area:SNCF:87718155: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87718155/departures?count=10
+error fetching stop_area:SNCF:87718841: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87718841/departures?count=10
+error fetching stop_area:SNCF:87582668: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87582668/departures?count=10
+error fetching stop_area:SNCF:87144410: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87144410/departures?count=10
+error fetching stop_area:SNCF:87747196: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87747196/departures?count=10
+error fetching stop_area:SNCF:87758672: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87758672/departures?count=10
+error fetching stop_area:SNCF:87683680: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87683680/departures?count=10
+error fetching stop_area:SNCF:87580340: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87580340/departures?count=10
+error fetching stop_area:SNCF:87671479: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87671479/departures?count=10
+error fetching stop_area:SNCF:87784231: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87784231/departures?count=10
+error fetching stop_area:SNCF:87314526: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87314526/departures?count=10
+error fetching stop_area:SNCF:87444539: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87444539/departures?count=10
+error fetching stop_area:SNCF:87381848: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87381848/departures?count=10
+error fetching stop_area:SNCF:87746859: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87746859/departures?count=10
+error fetching stop_area:SNCF:87741272: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87741272/departures?count=10
+error fetching stop_area:SNCF:87697151: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87697151/departures?count=10
+error fetching stop_area:SNCF:87697144: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87697144/departures?count=10
+error fetching stop_area:SNCF:87597120: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87597120/departures?count=10
+error fetching stop_area:SNCF:87753657: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87753657/departures?count=10
+error fetching stop_area:SNCF:87345421: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87345421/departures?count=10
+error fetching stop_area:SNCF:87286146: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87286146/departures?count=10
+error fetching stop_area:SNCF:87396549: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87396549/departures?count=10
+error fetching stop_area:SNCF:87360339: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87360339/departures?count=10
+error fetching stop_area:SNCF:87737759: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87737759/departures?count=10
+error fetching stop_area:SNCF:87281121: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87281121/departures?count=10
+error fetching stop_area:SNCF:87545467: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87545467/departures?count=10
+error fetching stop_area:SNCF:87192153: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87192153/departures?count=10
+error fetching stop_area:SNCF:87342014: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87342014/departures?count=10
+error fetching stop_area:SNCF:87407502: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87407502/departures?count=10
+error fetching stop_area:SNCF:87394486: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87394486/departures?count=10
+error fetching stop_area:SNCF:87643957: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87643957/departures?count=10
+error fetching stop_area:SNCF:87192401: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87192401/departures?count=10
+error fetching stop_area:SNCF:87714378: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87714378/departures?count=10
+error fetching stop_area:SNCF:87215707: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87215707/departures?count=10
+error fetching stop_area:SNCF:87543058: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87543058/departures?count=10
+error fetching stop_area:SNCF:87672212: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87672212/departures?count=10
+error fetching stop_area:SNCF:87734251: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87734251/departures?count=10
+error fetching stop_area:SNCF:87286864: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87286864/departures?count=10
+error fetching stop_area:SNCF:87381137: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87381137/departures?count=10
+error fetching stop_area:SNCF:87763250: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87763250/departures?count=10
+error fetching stop_area:SNCF:87672162: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87672162/departures?count=10
+error fetching stop_area:SNCF:87613075: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87613075/departures?count=10
+error fetching stop_area:SNCF:87586321: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87586321/departures?count=10
+error fetching stop_area:SNCF:87545251: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87545251/departures?count=10
+error fetching stop_area:SNCF:87751750: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87751750/departures?count=10
+error fetching stop_area:SNCF:87594465: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87594465/departures?count=10
+error fetching stop_area:SNCF:87192104: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87192104/departures?count=10
+error fetching stop_area:SNCF:87535096: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87535096/departures?count=10
+error fetching stop_area:SNCF:87337089: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87337089/departures?count=10
+error fetching stop_area:SNCF:87758599: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87758599/departures?count=10
+error fetching stop_area:SNCF:87386730: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87386730/departures?count=10
+error fetching stop_area:SNCF:87734111: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87734111/departures?count=10
+error fetching stop_area:SNCF:87491233: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87491233/departures?count=10
+error fetching stop_area:SNCF:87611764: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87611764/departures?count=10
+error fetching stop_area:SNCF:87240234: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87240234/departures?count=10
+error fetching stop_area:SNCF:87396572: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87396572/departures?count=10
+error fetching stop_area:SNCF:87345447: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87345447/departures?count=10
+error fetching stop_area:SNCF:87342246: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87342246/departures?count=10
+error fetching stop_area:SNCF:87314518: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87314518/departures?count=10
+error fetching stop_area:SNCF:87613224: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87613224/departures?count=10
+error fetching stop_area:SNCF:87316604: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87316604/departures?count=10
+error fetching stop_area:SNCF:87191684: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87191684/departures?count=10
+error fetching stop_area:SNCF:87172122: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87172122/departures?count=10
+error fetching stop_area:SNCF:87611749: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87611749/departures?count=10
+error fetching stop_area:SNCF:87134387: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87134387/departures?count=10
+error fetching stop_area:SNCF:87668459: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87668459/departures?count=10
+error fetching stop_area:SNCF:87317230: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87317230/departures?count=10
+error fetching stop_area:SNCF:87444059: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87444059/departures?count=10
+error fetching stop_area:SNCF:87281428: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87281428/departures?count=10
+error fetching stop_area:SNCF:87194357: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87194357/departures?count=10
+error fetching stop_area:SNCF:87415158: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87415158/departures?count=10
+error fetching stop_area:SNCF:80021402: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:80021402/departures?count=10
+error fetching stop_area:SNCF:87562421: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87562421/departures?count=10
+error fetching stop_area:SNCF:87271411: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87271411/departures?count=10
+error fetching stop_area:SNCF:87295600: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87295600/departures?count=10
+error fetching stop_area:SNCF:87313767: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87313767/departures?count=10
+error fetching stop_area:SNCF:87783266: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87783266/departures?count=10
+error fetching stop_area:SNCF:87545657: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87545657/departures?count=10
+error fetching stop_area:SNCF:87476200: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87476200/departures?count=10
+error fetching stop_area:SNCF:87726760: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87726760/departures?count=10
+error fetching stop_area:SNCF:87645002: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87645002/departures?count=10
+error fetching stop_area:SNCF:87611384: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87611384/departures?count=10
+error fetching stop_area:SNCF:87117457: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87117457/departures?count=10
+error fetching stop_area:SNCF:87694570: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87694570/departures?count=10
+error fetching stop_area:SNCF:87276543: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87276543/departures?count=10
+error fetching stop_area:SNCF:87683573: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87683573/departures?count=10
+error fetching stop_area:SNCF:87117119: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87117119/departures?count=10
+error fetching stop_area:SNCF:87429761: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87429761/departures?count=10
+error fetching stop_area:SNCF:87713347: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87713347/departures?count=10
+error fetching stop_area:SNCF:87304691: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87304691/departures?count=10
+error fetching stop_area:SNCF:87683789: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87683789/departures?count=10
+error fetching stop_area:SNCF:87171579: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87171579/departures?count=10
+error fetching stop_area:SNCF:87543207: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87543207/departures?count=10
+error fetching stop_area:SNCF:87381038: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87381038/departures?count=10
+error fetching stop_area:SNCF:87381046: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87381046/departures?count=10
+error fetching stop_area:SNCF:87295725: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87295725/departures?count=10
+error fetching stop_area:SNCF:87295733: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87295733/departures?count=10
+error fetching stop_area:SNCF:87765008: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87765008/departures?count=10
+error fetching stop_area:SNCF:87318964: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87318964/departures?count=10
+error fetching stop_area:SNCF:87616011: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87616011/departures?count=10
+error fetching stop_area:SNCF:87342584: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87342584/departures?count=10
+error fetching stop_area:SNCF:87576439: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87576439/departures?count=10
+error fetching stop_area:SNCF:87718551: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87718551/departures?count=10
+error fetching stop_area:SNCF:87448514: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87448514/departures?count=10
+error fetching stop_area:SNCF:87313296: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87313296/departures?count=10
+error fetching stop_area:SNCF:87691725: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87691725/departures?count=10
+error fetching stop_area:SNCF:87215111: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87215111/departures?count=10
+error fetching stop_area:SNCF:87407056: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87407056/departures?count=10
+error fetching stop_area:SNCF:87407049: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87407049/departures?count=10
+error fetching stop_area:SNCF:87611533: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87611533/departures?count=10
+error fetching stop_area:SNCF:87171561: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87171561/departures?count=10
+error fetching stop_area:SNCF:87437806: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87437806/departures?count=10
+error fetching stop_area:SNCF:87571638: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87571638/departures?count=10
+error fetching stop_area:SNCF:87110296: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87110296/departures?count=10
+error fetching stop_area:SNCF:87574442: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87574442/departures?count=10
+error fetching stop_area:SNCF:87115337: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87115337/departures?count=10
+error fetching stop_area:SNCF:87644039: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87644039/departures?count=10
+error fetching stop_area:SNCF:87141408: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87141408/departures?count=10
+error fetching stop_area:SNCF:87590349: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87590349/departures?count=10
+error fetching stop_area:SNCF:87141416: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87141416/departures?count=10
+error fetching stop_area:SNCF:87170068: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87170068/departures?count=10
+error fetching stop_area:SNCF:80142778: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:80142778/departures?count=10
+error fetching stop_area:SNCF:87170357: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87170357/departures?count=10
+error fetching stop_area:SNCF:87618702: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87618702/departures?count=10
+error fetching stop_area:SNCF:87613604: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87613604/departures?count=10
+error fetching stop_area:SNCF:87684191: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87684191/departures?count=10
+error fetching stop_area:SNCF:87695015: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87695015/departures?count=10
+error fetching stop_area:SNCF:87758680: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87758680/departures?count=10
+error fetching stop_area:SNCF:87783647: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87783647/departures?count=10
+error fetching stop_area:SNCF:87764571: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87764571/departures?count=10
+error fetching stop_area:SNCF:87773457: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87773457/departures?count=10
+error fetching stop_area:SNCF:87394411: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87394411/departures?count=10
+error fetching stop_area:SNCF:87286179: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87286179/departures?count=10
+error fetching stop_area:SNCF:87342592: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87342592/departures?count=10
+error fetching stop_area:SNCF:87710780: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87710780/departures?count=10
+error fetching stop_area:SNCF:87144147: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87144147/departures?count=10
+error fetching stop_area:SNCF:87286872: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87286872/departures?count=10
+error fetching stop_area:SNCF:87313569: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87313569/departures?count=10
+error fetching stop_area:SNCF:87420828: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87420828/departures?count=10
+error fetching stop_area:SNCF:87726869: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87726869/departures?count=10
+error fetching stop_area:SNCF:87571604: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87571604/departures?count=10
+error fetching stop_area:SNCF:87681437: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87681437/departures?count=10
+error fetching stop_area:SNCF:87111864: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87111864/departures?count=10
+error fetching stop_area:SNCF:87640656: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87640656/departures?count=10
+error fetching stop_area:SNCF:87783324: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87783324/departures?count=10
+error fetching stop_area:SNCF:87755223: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87755223/departures?count=10
+error fetching stop_area:SNCF:87474189: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87474189/departures?count=10
+error fetching stop_area:SNCF:87314906: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87314906/departures?count=10
+error fetching stop_area:SNCF:87643890: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87643890/departures?count=10
+error fetching stop_area:SNCF:87213298: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87213298/departures?count=10
+error fetching stop_area:SNCF:87182840: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87182840/departures?count=10
+error fetching stop_area:SNCF:87784298: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87784298/departures?count=10
+error fetching stop_area:SNCF:87175042: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87175042/departures?count=10
+error fetching stop_area:SNCF:87118299: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87118299/departures?count=10
+error fetching stop_area:SNCF:87727909: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87727909/departures?count=10
+error fetching stop_area:SNCF:87215608: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87215608/departures?count=10
+error fetching stop_area:SNCF:87398735: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87398735/departures?count=10
+error fetching stop_area:SNCF:87732222: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87732222/departures?count=10
+error fetching stop_area:SNCF:87215616: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87215616/departures?count=10
+error fetching stop_area:SNCF:87615757: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87615757/departures?count=10
+error fetching stop_area:SNCF:87462911: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87462911/departures?count=10
+error fetching stop_area:SNCF:87139527: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87139527/departures?count=10
+error fetching stop_area:SNCF:87139535: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87139535/departures?count=10
+error fetching stop_area:SNCF:71718010: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:71718010/departures?count=10
+error fetching stop_area:SNCF:87411264: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87411264/departures?count=10
+error fetching stop_area:SNCF:87297291: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87297291/departures?count=10
+error fetching stop_area:SNCF:87141754: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87141754/departures?count=10
+error fetching stop_area:SNCF:87405712: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87405712/departures?count=10
+error fetching stop_area:SNCF:87783563: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87783563/departures?count=10
+error fetching stop_area:SNCF:87192658: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87192658/departures?count=10
+error fetching stop_area:SNCF:87193110: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87193110/departures?count=10
+error fetching stop_area:SNCF:87214247: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87214247/departures?count=10
+error fetching stop_area:SNCF:87582759: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87582759/departures?count=10
+error fetching stop_area:SNCF:87182113: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87182113/departures?count=10
+error fetching stop_area:SNCF:87659870: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87659870/departures?count=10
+error fetching stop_area:SNCF:87726778: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87726778/departures?count=10
+error fetching stop_area:SNCF:87184200: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87184200/departures?count=10
+error fetching stop_area:SNCF:82007187: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:82007187/departures?count=10
+error fetching stop_area:SNCF:87699223: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87699223/departures?count=10
+prepared 0 realtime docs
+no docs to push
+[2025-11-13T12:41:08+01:00] done
+[2025-11-13T13:36:45+01:00] running realtime poll (limit=10, push=1)
+error fetching stop_area:SNCF:87745497: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87745497/departures?count=10
+error fetching stop_area:SNCF:87365155: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87365155/departures?count=10
+error fetching stop_area:SNCF:87761270: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87761270/departures?count=10
+error fetching stop_area:SNCF:87295055: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87295055/departures?count=10
+error fetching stop_area:SNCF:87721324: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87721324/departures?count=10
+error fetching stop_area:SNCF:87697011: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87697011/departures?count=10
+error fetching stop_area:SNCF:87287219: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87287219/departures?count=10
+error fetching stop_area:SNCF:87757567: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87757567/departures?count=10
+error fetching stop_area:SNCF:87757674: 429 Client Error: TOO MANY REQUESTS for url: https://api.sncf.com/v1/coverage/sncf/stop_areas/stop_area:SNCF:87757674/departures?count=10
+Traceback (most recent call last):
+  File "/home/sterben/projet_rse_sncf/scripts/simple_realtime_poll.py", line 240, in <module>
+    main(limit=args.limit, push=args.push)
+  File "/home/sterben/projet_rse_sncf/scripts/simple_realtime_poll.py", line 209, in main
+    deps = fetch_departures(s, token, limit=limit)
+  File "/home/sterben/projet_rse_sncf/scripts/simple_realtime_poll.py", line 53, in fetch_departures
+    resp = requests.get(url, auth=(token, ''))
+  File "/home/sterben/.local/lib/python3.10/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/home/sterben/.local/lib/python3.10/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/home/sterben/.local/lib/python3.10/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/sterben/.local/lib/python3.10/site-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/home/sterben/.local/lib/python3.10/site-packages/requests/adapters.py", line 486, in send
+    resp = conn.urlopen(
+  File "/home/sterben/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+  File "/home/sterben/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 467, in _make_request
+    self._validate_conn(conn)
+  File "/home/sterben/.local/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1099, in _validate_conn
+    conn.connect()
+  File "/home/sterben/.local/lib/python3.10/site-packages/urllib3/connection.py", line 653, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+  File "/home/sterben/.local/lib/python3.10/site-packages/urllib3/connection.py", line 806, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+  File "/home/sterben/.local/lib/python3.10/site-packages/urllib3/util/ssl_.py", line 440, in ssl_wrap_socket
+    context.load_verify_locations(ca_certs, ca_cert_dir, ca_cert_data)
+KeyboardInterrupt
